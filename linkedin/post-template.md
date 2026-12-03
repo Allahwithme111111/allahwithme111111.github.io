@@ -4,7 +4,6 @@ Fixed structure for every English and Arabic LinkedIn post. Follow it in order.
 
 ## Structure
 
-0. **Channel line**: first line of every post, before the hook: "📢 [TELEGRAM CHANNEL NAME: to be provided]". No full link in the body; put the link in the first comment.
 1. **Hook**: a real question someone asked, then a reply that reframes it (e.g., "that's the wrong question").
 2. **Myth line**: "Most professionals assume X. They don't."
 3. **What it covers**: 🔹 bullets, one line each, then a "The real difference:" line.
@@ -13,7 +12,8 @@ Fixed structure for every English and Arabic LinkedIn post. Follow it in order.
 6. **Global standards / sources**: facts backed by a source, tied to SDGs or standards where relevant.
 7. **Insight line**: one 💡 sentence that sums up the idea.
 8. **CTA**: one 📌 question that invites comments.
-9. **Hashtags**: 4 to 6, at the end.
+9. **Channel line**: one line near the end, just before the hashtags: "📢 Follow the Telegram channel: [TELEGRAM CHANNEL NAME: to be provided]". No full link in the body; put the link in the first comment.
+10. **Hashtags**: 4 to 6, at the very end.
 
 ## Angle
 
