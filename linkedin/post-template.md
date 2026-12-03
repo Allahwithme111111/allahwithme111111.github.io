@@ -4,6 +4,7 @@ Fixed structure for every English and Arabic LinkedIn post. Follow it in order.
 
 ## Structure
 
+0. **Channel line**: first line of every post, before the hook: "📢 [TELEGRAM CHANNEL NAME: to be provided]". No full link in the body; put the link in the first comment.
 1. **Hook**: a real question someone asked, then a reply that reframes it (e.g., "that's the wrong question").
 2. **Myth line**: "Most professionals assume X. They don't."
 3. **What it covers**: 🔹 bullets, one line each, then a "The real difference:" line.
