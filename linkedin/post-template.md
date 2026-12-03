@@ -1,0 +1,23 @@
+# LinkedIn Post Template (English)
+
+Fixed structure for every English LinkedIn post. Follow it in order.
+
+## Structure
+
+1. **Hook**: a real question someone asked, then a reply that reframes it (e.g., "that's the wrong question").
+2. **Myth line**: "Most professionals assume X. They don't."
+3. **What it covers**: 🔹 bullets, one line each, then a "The real difference:" line.
+4. **By the numbers**: specific facts as short bullets. Verify each one against an official source before publishing.
+5. **Lessons**: three numbered items (1️⃣ 2️⃣ 3️⃣), each with a short title and a one-line explanation.
+6. **Global standards / sources**: facts backed by a source, tied to SDGs or standards where relevant.
+7. **Insight line**: one 💡 sentence that sums up the idea.
+8. **CTA**: one 📌 question that invites comments.
+9. **Hashtags**: 4 to 6, at the end.
+
+## Rules
+
+- Short lines. Blank lines between sections.
+- Every number needs a source. If a figure is unverified, drop it or mark it as an estimate.
+- No invented personal results. Use "here's how it works" or news framing unless the author actually did the test.
+- No outbound links in the post body. Put links in the first comment.
+- Emojis only as section markers, as in the template above.
