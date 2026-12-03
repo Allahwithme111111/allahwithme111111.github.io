@@ -1,6 +1,6 @@
 # LinkedIn Post Template (English)
 
-Fixed structure for every English LinkedIn post. Follow it in order.
+Fixed structure for every English and Arabic LinkedIn post. Follow it in order.
 
 ## Structure
 
@@ -29,6 +29,16 @@ LinkedIn does not publish its feed ranking model. These rules come from third-pa
 - End with one question that invites comments. Comments are reported as a heavily weighted signal (third-party).
 - Vary the format between posts. Repeating one format back-to-back is reported to reduce reach (single source).
 - Don't quote exact weights, thresholds, or character-count "sweet spots" as facts.
+
+## Arabic posts
+
+- Same structure, order, angle, and algorithm practices as the English template.
+- Section markers and emojis follow the same pattern (🧠 hook, 🔍 coverage, 📊 numbers, 1️⃣ 2️⃣ 3️⃣ lessons, 🏅 standards, 💡 insight, 📌 question).
+- Write in clear Arabic, professional and easy to read.
+- Keep tool names, standards, and acronyms in English (IESVE, EnergyPlus, ASHRAE 140, SDG 7).
+- Hashtags in English.
+- End with one 📌 question in Arabic.
+- Verify every fact and standard reference before publishing.
 
 ## Rules
 
