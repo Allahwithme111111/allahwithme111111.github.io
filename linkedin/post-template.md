@@ -18,6 +18,18 @@ Fixed structure for every English LinkedIn post. Follow it in order.
 
 Every post is written from the energy modeling perspective: how the topic changes simulation inputs, calibration, and the gap between predicted and metered performance. Applies to English and Arabic posts.
 
+## Algorithm
+
+LinkedIn does not publish its feed ranking model. These rules come from third-party guidance and are not confirmed by LinkedIn. Treat them as practices, not as known weights.
+
+- Put external links in the first comment, not the post body. Reported to reduce reach (third-party; moderate evidence).
+- Lead with specific, topic-level expertise. Reported that LinkedIn's 2026 feed changes favor topical depth over generic engagement bait (third-party reports; not verified on LinkedIn's own pages).
+- Avoid engagement bait such as "comment YES to get the file". Reported as penalized (third-party).
+- Use short lines and clear section breaks. Reported to support dwell time (third-party).
+- End with one question that invites comments. Comments are reported as a heavily weighted signal (third-party).
+- Vary the format between posts. Repeating one format back-to-back is reported to reduce reach (single source).
+- Don't quote exact weights, thresholds, or character-count "sweet spots" as facts.
+
 ## Rules
 
 - Short lines. Blank lines between sections.
