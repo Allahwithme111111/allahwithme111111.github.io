@@ -40,6 +40,9 @@ LinkedIn does not publish its feed ranking model. These rules come from third-pa
 - Hashtags in English.
 - End with one 📌 question in Arabic.
 - Verify every fact and standard reference before publishing.
+- Direction: every Arabic line starts with an Arabic word. Never start a line with an English term, tool name, or number. Put English terms in the middle or at the end of the line, e.g. "محرك EnergyPlus مفتوح المصدر", not "EnergyPlus مفتوح المصدر".
+- Only hashtags and the channel name are left-to-right lines. Keep them on their own lines at the end.
+- Don't rely on invisible direction characters. LinkedIn strips them on paste.
 
 ## Rules
 
