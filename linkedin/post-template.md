@@ -12,7 +12,7 @@ Fixed structure for every English and Arabic LinkedIn post. Follow it in order.
 6. **Global standards / sources**: facts backed by a source, tied to SDGs or standards where relevant.
 7. **Insight line**: one 💡 sentence that sums up the idea.
 8. **CTA**: one 📌 question that invites comments.
-9. **Channel line**: one line near the end, just before the hashtags: "📢 Follow the Telegram channel: [TELEGRAM CHANNEL NAME: to be provided]". No full link in the body; put the link in the first comment.
+9. **Channel line**: one line near the end, just before the hashtags: "📢 Follow the Telegram channel: رحلة استدامة المباني". No full link in the body; put the link in the first comment.
 10. **Hashtags**: 4 to 6, at the very end.
 
 ## Angle
