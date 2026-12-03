@@ -14,6 +14,10 @@ Fixed structure for every English LinkedIn post. Follow it in order.
 8. **CTA**: one 📌 question that invites comments.
 9. **Hashtags**: 4 to 6, at the end.
 
+## Angle
+
+Every post is written from the energy modeling perspective: how the topic changes simulation inputs, calibration, and the gap between predicted and metered performance. Applies to English and Arabic posts.
+
 ## Rules
 
 - Short lines. Blank lines between sections.
